@@ -1,0 +1,17 @@
+{
+ "name": "ssl_simmim",
+ "group": "SSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.6785,
+ "chance": 0.5374,
+ "first10_loss": 0.50699,
+ "last10_loss": 0.09348,
+ "gpu_h": 0.066,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 14:39",
+ "notes": "SimMIM (Xie et al. 2022): random patch masking 60 % with a mask token in the encoder, one linear head predicts raw pixels of the masked patches, L1 loss; pre-training 4000 steps x 128 crops; probe on 26716 / 6699 crops; seed 777"
+}
